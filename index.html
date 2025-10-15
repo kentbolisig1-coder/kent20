@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- FontAwesome for icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="logo"><span>Kent</span>Portfolio</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Container -->
+  <div class="container">
+    <!-- Home Section -->
+    <section id="home" class="slides">
+      <div class="image-container">
+        <img src="1.png" alt="Profile" />
+      </div>
+      <div class="text">
+        <h1>Hello, I'm <span>Kent </span></h1>
+        <h2>A <span>Computer Science Student</span></h2>
+        <p>Passionate about building modern, responsive, and interactive websites.</p>
+        <a href="resume1.pdf" class="btn">Resume</a>
+        <div class="socials">
+          <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
+          <a href="https://x.com/login"><i class="fab fa-twitter"></i></a>
+          <a href="https://github.com/kentbolisig1-coder/kentoy.git"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+   <section id="about" class="slides">
+  <div class="about-header">
+    <h2>About <span>Me</span></h2>
+    <p class="intro-line">Let’s get to know me better</p>
+  </div>
+
+    <div class="about-text">
+      <h3>Hi, I’m <span>Kent Christian S. Bolisig</span></h3>
+      <p>
+        I’m <span>21 years old</span> and I’m from <span>Combado, Bacong, Negros Oriental</span>.  
+        I’m passionate about <span>technology</span>, <span>web development</span>, and constantly improving my design and coding skills.  
+      </p>
+      <p>
+        When I’m not coding, you’ll find me enjoying sports — especially <span>basketball</span> 🏀 — or exploring the beauty of nature 🌿.  
+        I’m currently studying <span>Computer Science at MDC</span>, and my goal is to create impactful digital experiences.
+      </p>
+
+      <div class="about-highlights">
+        <div class="highlight-card">
+          <i class="fas fa-code"></i>
+          <h4>Web Development</h4>
+          <p>Building modern, responsive websites with creativity and logic.</p>
+        </div>
+        <div class="highlight-card">
+          <i class="fas fa-basketball-ball"></i>
+          <h4>Sports Enthusiast</h4>
+          <p>Teamwork, discipline, and focus both in life and on the court.</p>
+        </div>
+        <div class="highlight-card">
+          <i class="fas fa-graduation-cap"></i>
+          <h4>Student at MDC</h4>
+          <p>Learning the art and science of Computer Science with passion.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Skills Section -->
+   <section id="skills" class="slides">
+  <h2>My <span>Skills</span></h2>
+  <div class="skills-container">
+
+    <div class="skill-card">
+      <div class="skill-circle" style="--percent: 90%" data-skill="90%"></div>
+      <h3>HTML</h3>
+      <p>Strong foundation in modern HTML5 semantic structure and accessibility.</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-circle" style="--percent: 80%" data-skill="80%"></div>
+      <h3>CSS</h3>
+      <p>Expertise in responsive layouts, animations, and creative UI styling.</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-circle" style="--percent: 65%" data-skill="65%"></div>
+      <h3>JavaScript</h3>
+      <p>Knowledgeable in DOM manipulation, ES6, and interactivity design.</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-circle" style="--percent: 75%" data-skill="75%"></div>
+      <h3>Python</h3>
+      <p>Experience in automation, data analysis, and backend scripting.</p>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- Gallery Section -->
+     <!-- Gallery Section -->
+<section id="gallery" class="slides">
+  <h2>My <span>Gallery</span></h2>
+  <div class="gallery-container">
+    <div class="carousel">
+      <div class="carousel-track">
+        <img src="1.jpg" alt="Project 1">
+        <img src="0.jpg" alt="Project 2">
+        <img src="7.jpg" alt="Project 3">
+        <img src="8.jpg" alt="Project 4">
+        <img src="9.jpg" alt="Project 5">
+         <img src="2.jpg" alt="Project 3">
+        <img src="3.jpg" alt="Project 4">
+        <img src="10.jpg" alt="Project 5">
+      </div>
+    </div>
+    <div class="carousel-buttons">
+      <button class="prev"><i class="fas fa-chevron-left"></i></button>
+      <button class="next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="slides">
+  
+  <h2>Contact <span>Me</span></h2>
+  <p class="contact-intro">Feel free to reach out — I’d love to hear from you!</p>
+
+  <div class="contact-container">
+    <form class="contact-form" action="#" method="POST">
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Your Name" required />
+      </div>
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Your Email" required />
+      </div>
+      <div class="form-group">
+        <input type="text" name="subject" placeholder="Subject" required />
+      </div>
+      <div class="form-group">
+        <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+      </div>
+      <button type="submit" class="btn submit-btn">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <h3>Get in Touch</h3>
+      <p><i class="fas fa-envelope"></i> kentbolisig1@example.com</p>
+      <p><i class="fas fa-phone"></i> 09754668470</p>
+      <p><i class="fas fa-map-marker-alt"></i> Bacong, Negros Oriental</p>
+
+      <div class="contact-socials">
+        <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
+        <a href="https://x.com/login"><i class="fab fa-twitter"></i></a>
+        <a href="https://github.com/kentbolisig1-coder/kentoy.git"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  
+          <!-- Footer -->
+  <!-- Footer -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-top">
+      <div class="footer-about">
+        <h3>Kent Portfolio</h3>
+        <p>
+          A personal showcase of creativity, code, and design.  
+          Passionate about crafting responsive and interactive digital experiences.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Info</h4>
+        <p><i class="fas fa-envelope"></i> kentbolisig1@example.com</p>
+        <p><i class="fas fa-phone"></i> 09754668470</p>
+        <p><i class="fas fa-map-marker-alt"></i> Bacong, Negros Oriental</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
+        <a href="https://x.com/login"><i class="fab fa-twitter"></i></a>
+        <a href="https://github.com/kentbolisig1-coder/kentoy.git"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <p class="footer-credit">Addressed to <span> Mr. Lawrence Euniel S. Caguioa</span></p>
+      <p>&copy; 2025 Kent Portfolio. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
